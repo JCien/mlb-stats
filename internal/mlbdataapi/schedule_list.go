@@ -16,7 +16,7 @@ func (c *Client) ListTeams() (RespSchedule, error) {
 
 	apiKey := os.Getenv("mlbAPIKey")
 
-	url := baseURL + "/schedule.json"
+	url := baseURL + "/games/2025/PST/schedule.json"
 
 	if val, ok := c.cache.Get(url); ok {
 		scheduleResp := RespSchedule{}
